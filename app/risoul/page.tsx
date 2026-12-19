@@ -141,10 +141,6 @@ export default function Risoul() {
     subtitle="Consultez les périodes disponibles pour votre séjour."
   />
 
-  <div style={{ marginTop: 30 }}>
-    <SectionTitle title="Été 2026" />
-    <PricingCard prices={risoul.availability.summer2026} />
-  </div>
 
   <div style={{ marginTop: 50 }}>
     <SectionTitle title="Hiver 2026 / 2027" />

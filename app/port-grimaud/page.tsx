@@ -136,10 +136,6 @@ export default function PortGrimaud() {
     subtitle="Consultez les périodes disponibles pour votre séjour."
   />
 
-  <div style={{ marginTop: 30 }}>
-    <SectionTitle title="☀️ Saison 2026" />
-    <PricingCard prices={portGrimaud.availability.season2026} />
-  </div>
 
   <div style={{ marginTop: 50 }}>
     <SectionTitle title="☀️ Saison 2027" />

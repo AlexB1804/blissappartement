@@ -87,40 +87,6 @@ practicalInfos: [
 
 
   availability: {
-  season2026: [
-    {
-      period: "16/06 → 10/07",
-      price: "RÉSERVÉ",
-      booked: true,
-    },
-    {
-      period: "10/07 → 20/07",
-      price: "1150 € / semaine",
-    },
-    {
-      period: "20/07 → 16/08",
-      price: "RÉSERVÉ",
-      booked: true,
-    },
-    {
-      period: "16/08 → 22/08",
-      price: "1250 € / semaine",
-    },
-    {
-      period: "22/08 → 05/09",
-      price: "1150 € / semaine",
-    },
-    {
-      period: "05/09 → 04/10",
-      price: "RÉSERVÉ",
-      booked: true,
-    },
-    {
-      period: "04/10 → 31/10",
-      price: "650 € / semaine",
-    },
-  ],
-
   season2027: [
     {
       period: "03/04 → 30/04",
@@ -144,11 +110,16 @@ practicalInfos: [
       price: "850 € / semaine",
     },
     {
-      period: "26/06 → 03/07",
+      period: "26/06 → 06/07",
       price: "950 € / semaine",
     },
     {
-      period: "03/07 → 24/07",
+      period: "07/07 → 13/07",
+      price: "RÉSERVÉ",
+      booked: true,
+    },
+    {
+      period: "14/07 → 23/07",
       price: "1050 € / semaine",
     },
     {
@@ -172,16 +143,13 @@ practicalInfos: [
       price: "950 € / semaine",
     },
     {
-      period: "18/09 → 25/09",
-      price: "850 € / semaine",
+      period: "19/09 → 03/10",
+      price: "RÉSERVÉ",
+      booked: true,
     },
     {
-      period: "25/09 → 09/10",
-      price: "750 € / semaine",
-    },
-    {
-      period: "09/10 → 30/10",
-      price: "650 € / semaine",
+      period: "04/10 → 30/10",
+      price: "700 € / semaine",
     },
   ],
 },

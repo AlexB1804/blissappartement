@@ -87,32 +87,26 @@ practicalInfos: [
 ],
 
   availability: {
-  summer2026: [
-    { period: "04/07 → 25/07", price: "495 € / semaine", available: true },
-    { period: "25/07 → 22/08", price: "520 € / semaine", available: true },
-    { period: "15/08 → 22/08", price: "Réservé", booked: true },
-    { period: "22/08 → 29/08", price: "495 € / semaine", available: true },
-  ],
-
   summer2027: [
-    { period: "03/07 → 31/07", price: "495 € / semaine", available: true },
-    { period: "31/07 → 21/08", price: "525 € / semaine", available: true },
-    { period: "21/08 → 28/08", price: "495 € / semaine", available: true },
+    { period: "03/07 → 31/07", price: "500 € / semaine", available: true },
+    { period: "31/07 → 21/08", price: "550 € / semaine", available: true },
+    { period: "21/08 → 28/08", price: "500 € / semaine", available: true },
   ],
 
   winter2026_2027: [
     { period: "11/12 → 15/12", price: "Réservé", booked: true },
     { period: "19/12 → 26/12", price: "Réservé", booked: true },
     { period: "26/12 → 02/01", price: "Réservé", booked: true },
-    { period: "02/01 → 23/01", price: "650 € / semaine", available: true },
+    { period: "03/01 → 10/01", price: "Réservé", booked: true },
+    { period: "10/01 → 23/01", price: "680 € / semaine", available: true },
     { period: "23/01 → 30/01", price: "Réservé", booked: true },
     { period: "30/01 → 06/02", price: "Réservé", booked: true },
     { period: "06/02 → 12/02", price: "Réservé", booked: true },
-    { period: "12/02 → 21/02", price: "1180 € / semaine", available: true },
+    { period: "12/02 → 21/02", price: "Réservé", booked: true },
     { period: "21/02 → 28/03", price: "Réservé", booked: true },
     { period: "28/02 → 06/03", price: "Réservé", booked: true },
-    { period: "06/03 → 13/03", price: "750 € / semaine", available: true },
-    { period: "13/03 → 10/04", price: "650 € / semaine", available: true },
+    { period: "06/03 → 13/03", price: "Réservé", booked: true },
+    { period: "13/03 → 10/04", price: "680 € / semaine", available: true },
   ],
 },
 
